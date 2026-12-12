@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-recrystallisation-and-purity",
+  "version": "1.0.0",
+  "description": "Recrystallisation in Arabic: the percentage recovered, the least hot solvent a mass needs and what the mother liquor keeps, and the melting-point test for purity",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["chemistry", "recrystallisation", "purity", "melting point", "practical", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
